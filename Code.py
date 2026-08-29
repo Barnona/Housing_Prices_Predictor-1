@@ -7,8 +7,8 @@ from sklearn.model_selection import train_test_split
 from sklearn.tree import DecisionTreeRegressor
 
 #Read Train and Test Dataset
-train_data = pd.read_csv("/kaggle/input/home-data-for-ml-course/train.csv")
-test_data = pd.read_csv("/kaggle/input/home-data-for-ml-course/test.csv")
+train_data = pd.read_csv("/train.csv")
+test_data = pd.read_csv("/test.csv")
 
 #Describe Train Dataset
 print("Train Data:")
